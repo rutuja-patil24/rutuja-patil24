@@ -6,9 +6,8 @@
 
 I build **full-stack applications and AI-powered systems**: LLM agents, natural-language interfaces to data, and machine learning models, from prototype to cloud deployment.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rutuja-b-patil)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rutujabpatil24@gmail.com)
 
 </div>
 
@@ -30,7 +29,7 @@ I build **full-stack applications and AI-powered systems**: LLM agents, natural-
 <td width="50%" valign="top">
 
 ### 🗄️ [Database Assistant](https://github.com/rutuja-patil24/Database_Assistant)
-Ask a database questions in plain English. An LLM turns them into SQL, runs them and explains the results. My master's project, reaching **82–96% accuracy** on benchmark queries.
+Ask a database questions in plain English. An LLM turns them into SQL, runs them and explains the results.
 
 `React` `FastAPI` `Gemini` `SQL` `GCP`
 
